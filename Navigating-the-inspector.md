@@ -12,8 +12,8 @@ Dynamic variable spaces are components within the inspector that make it so that
 
 * GlobalRowerConfigs
 * Devroom
-  * RowerDevUIX
   * Boat (in BoatGrid)
+    * RowerDevUIX
 * (SFRT1)Scull_Final_RealSize_TEST1
   * Rower
     * Rower menu
