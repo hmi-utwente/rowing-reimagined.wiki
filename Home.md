@@ -7,6 +7,9 @@ Welcome to the rowing-reimagined wiki!
 
 
 # Setup Researcher
+
+## Setting up in the real world
+
 ## Opening & storing the world
 
 ## Using the developer room
