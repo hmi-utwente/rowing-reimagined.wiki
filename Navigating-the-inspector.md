@@ -51,9 +51,23 @@ This floating red tesseract allows a developer to equip the redprint tool. It is
 
 ## Important slots
 
-### Environemnt
+### Environment
+The environment slot is the parent off all the static visuals that are not part of any rowing system. These are:
+* The mountain behind the dock
+* The randomly generated grey hills
+* The waterfall and first river section
+* A river section that moves with a user as they move along the river
 
-## Rowing
+These can be changed to change the general environment of the world.
+
+### Rowing
+The rowing system is split into 4 main components:
+* Globalrowerconfig, a way to store the tracker data between the dock and the boats
+* Devroom, the developer room that is used by the researcher to change race settings
+* Boats, the boats that move along the river during the race
+* Dockitems, The visuals of the dock and the RP3 machines that allow for calibration of the trackers
+
+Each of these components can be edited separately. This section contains the bulk of functionality and most of the code. Most changes to the platform are made in this slot.
 
 
 ## Dynamic variable spaces
