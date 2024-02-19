@@ -2,14 +2,13 @@
 
 Welcome to the rowing-reimagined wiki!
 
-# Downloading the platform
-
-
-
-# Setup Researcher
+# Getting started with the platform
 
 ## Setting up in the real world
 
+## Downloading the platform
+
+# Researcher Info
 ## Opening & storing the world
 
 ## Using the developer room
