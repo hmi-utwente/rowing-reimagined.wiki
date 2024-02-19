@@ -26,5 +26,5 @@ Welcome to the rowing-reimagined wiki!
 ## Working with ProtoFlux Redprints 
 
 ## Navigating the inspector
-
+[Navigating the inspector](https://github.com/hmi-utwente/rowing-reimagined/wiki/Navigating-the-inspector) explains where important aspects of the platform can be found within the Resonite platform.
 
