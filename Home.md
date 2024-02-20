@@ -5,6 +5,8 @@ Welcome to the rowing-reimagined wiki!
 # Getting started with the platform
 
 ## Setting up in the real world
+[Set up](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setting-up-in-the-real-world) in the real world with this guide.
+
 
 ## Downloading the platform
 
