@@ -4,7 +4,7 @@ Welcome to the rowing-reimagined wiki!
 
 # Getting started with the platform
 
-[This page](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setting-up-in-the-real-world)  explains everything needed to buy, physically set up and download to be ready to use the platform.
+[The first time setup](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setting-up-in-the-real-world)  explains everything needed to buy, physically set up and download to be ready to use the platform.
 
 # Researcher Info
 Within [Researcher Info](https://github.com/hmi-utwente/rowing-reimagined/wiki/Researcher-info) you can find all information regarding setting up a training scenario. It discusses how to download the world and gives details on all menus in the developer room.
