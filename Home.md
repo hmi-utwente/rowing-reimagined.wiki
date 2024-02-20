@@ -11,11 +11,7 @@ Within [Researcher Info](https://github.com/hmi-utwente/rowing-reimagined/wiki/R
 
 
 # Setup Rower
-## Physical setup
-
-## Rower laptop setup
-
-## Resonite setup
+Use the [Setup rower](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setup-rower) page to set up individual rowers. This guide mostly discusses the digital steps. For the physical steps, use the first time setup guide.
 
 # Development guide
 ## Resonite basics
