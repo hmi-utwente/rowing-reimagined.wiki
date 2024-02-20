@@ -1,4 +1,5 @@
 # The finished setup
+![ConnectedRP3](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/6260fadb-1690-4b36-83ce-c6dd838fa5f1)
 
 # Setting up VR
 
@@ -28,8 +29,6 @@ Alternatives:
 
 ## How to place base stations
 The placement of the base stations affects the tracking quality of the system. Generally the base stations should be high up and on the opposite corners of the VR play space. Make sure that each tracker on the rowing machine can be seen by at least one base station at any given point to reduce the chance of tracking failure. Extra base stations focused on certain trackers can be used to improve the tracking quality.
-
-![ConnectedRP3](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/6260fadb-1690-4b36-83ce-c6dd838fa5f1)
 
 ## Setting up the rowing machine
 Place the RP3 in the middle of your play space, it is recommended to have the machine side facing the computers so the connecting cable doesn't tangle.
