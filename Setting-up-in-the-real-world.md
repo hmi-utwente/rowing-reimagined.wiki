@@ -49,7 +49,7 @@ For the flywheel tracker put it on the front of the machine with electrical tape
 ## Setting up the computers
 There are two computers to set up, the one for the researcher and the one that for the participant. The researcher one needs to download SteamVR & Resonite. the participant's computer also needs to have the Valve index, the tundra tracker dongle and the RP3 data cable attached to it. As well as download the RP3 Interface and the data WebSocket.
 
-On the computer download SteamVR from Steam to use the Valve index. Steam is an online store that can be used to install gaming software. Boot up SteamVR and follow the room-scale setup. Also on Steam, download Resonite from the store. When booting up Resonite for the first time, create an account or log in to an existing one and follow the Tutorial.
+On the computer download SteamVR from [Steam](https://store.steampowered.com) to use the Valve index. Steam is an online store that can be used to install gaming software. Boot up SteamVR and follow the room-scale setup. Also on Steam, download [Resonite](https://store.steampowered.com/app/2519830/Resonite/) from the store. When booting up Resonite for the first time, create an account or log in to an existing one and follow the Tutorial.
 
 
 
