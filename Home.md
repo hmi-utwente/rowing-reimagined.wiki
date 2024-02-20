@@ -7,9 +7,8 @@ Welcome to the rowing-reimagined wiki!
 [This page](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setting-up-in-the-real-world)  explains everything needed to buy, physically set up and download to be ready to use the platform.
 
 # Researcher Info
-## Opening & storing the world
+Within [Researcher Info](https://github.com/hmi-utwente/rowing-reimagined/wiki/Researcher-info) you can find all information regarding setting up a training scenario. It discusses how to download the world and gives details on all menus in the developer room.
 
-## Using the developer room
 
 # Setup Rower
 ## Physical setup
