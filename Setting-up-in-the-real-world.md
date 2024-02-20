@@ -1,0 +1,53 @@
+# The finished setup
+
+# Setting up VR
+
+## Items needed
+The following items are needed for a full VR setup:
+* Base setup
+  * 2 base stations (Minimum, 4 preferred; Come with the VR headset)
+  * 2 base station stands
+  * Computer capable of VR
+* Per rower
+  * Valve index 
+  * Valve index controllers 
+  * 3 tundra trackers
+  * Strap for tundra tracker
+  * Computer capable of VR
+  * RP3 model T rowing machine
+  * USB A to mini USB cable (RP3 data cable)
+  * Electrical or double sided tape
+  * zip ties
+  * small plank
+
+Alternatives:
+* 2 base station stands -> 2 base station wall/roof attachments (included with VR headset)
+* Valve index -> HTC Vive Pro 2
+* Valve index controllers -> HTC Vive Pro 2 controllers
+* 3 tundra trackers -> 3 HTC Vive Tracker 3.0s
+
+## How to place base stations
+The placement of the base stations affects the tracking quality of the system. Generally the base stations should be high up and on the opposite corners of the VR play space. Make sure that each tracker on the rowing machine can be seen by at least one base station at any given point to reduce the chance of tracking failure. Extra base stations focused on certain trackers can be used to improve the tracking quality.
+
+## Setting up the rowing machine
+Place the RP3 in the middle of your play space, it is recommended to have the machine side facing the computers so the connecting cable doesn't tangle.
+
+![20240206_153345_HDR](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/464b1cbb-b84c-4764-990a-c09c1e46f0cd)
+To set up the rowing machine to be used with this platform, 3 trackers need to be affixed to it. These trackers are on the seat, the handle and the flywheel. 
+
+For the seat use the small plank, zip ties and electrical tape to attach the tracker to the seat, such that it is next to the seat.
+![20240206_153530](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/983bcdef-5455-4541-b97d-518093a77a00)
+
+For the handle use the strap to wrap it around the centre of the handle.
+![20240206_153509](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/3a2894d3-a056-4dad-b8c6-1714e6ea1e75)
+
+For the flywheel tracker put it on the front of the machine with electrical tape.
+![20240206_153441](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/07535f1d-cc53-458f-bbae-fc7996fd0f73)
+
+## Setting up the computers
+There are two computers to set up, the one for the researcher and the one that for the participant. The researcher one needs to download SteamVR & Resonite. the participant's computer also needs to have the Valve index, the tundra tracker dongle and the RP3 data cable attached to it. As well as download the RP3 Interface and the data WebSocket.
+
+On the computer download SteamVR from Steam to use the Valve index. Steam is an online store that can be used to install gaming software. Boot up SteamVR and follow the room-scale setup. Also on Steam, download Resonite from the store. When booting up Resonite for the first time, create an account or log in to an existing one and follow the Tutorial.
+
+
+
