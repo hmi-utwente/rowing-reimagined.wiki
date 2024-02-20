@@ -51,4 +51,3 @@ There are two computers to set up, the one for the researcher and the one that f
 On the computer download SteamVR from [Steam](https://store.steampowered.com) to use the Valve index. Steam is an online store that can be used to install gaming software. Boot up SteamVR and follow the room-scale setup. Also on Steam, download [Resonite](https://store.steampowered.com/app/2519830/Resonite/) from the store. When booting up Resonite for the first time, create an account or log in to an existing one and follow the Tutorial.
 
 
-
