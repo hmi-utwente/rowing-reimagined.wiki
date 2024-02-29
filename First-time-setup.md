@@ -1,3 +1,5 @@
+The first time setup shows all the items you would need in the physical world, as well as how to get the virtual world in Resonite to use the setup with.
+
 # The finished setup
 ![ConnectedRP3](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/6260fadb-1690-4b36-83ce-c6dd838fa5f1)
 
@@ -51,4 +53,6 @@ There are two computers to set up, the one for the researcher and the one that f
 On the computer download SteamVR from [Steam](https://store.steampowered.com) to use the Valve index. Steam is an online store that can be used to install gaming software. Boot up SteamVR and follow the room-scale setup. Also on Steam, download [Resonite](https://store.steampowered.com/app/2519830/Resonite/) from the store. When booting up Resonite for the first time, create an account or log in to an existing one and follow the Tutorial.
 
 # Setting up in VR
-Downloading and storing the world
+To gain access to the world copy the following link into Resonite, by pressing CTRL + V to paste it. resrec:///U-GalvynGrifith/R-6C4EADCE55A928E58B4B513243AA8B51950A75C80E8DEC2D7765D3FCD84B1E6B . This then spawns the public folder in your current world. Grab this folder, and save it to inventory using the context menu. 
+
+From this point, you can open the world from the public folder. If you want to edit the world or save your settings for future use. You have to open the world. Open your inventory to the place where you want to store the world. Then in the menu go to the session tab and press save as. This opens another context menu where you can press save to inventory.
