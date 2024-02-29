@@ -1,3 +1,5 @@
+This page provides some links on how to get started with ProtoFlux and Redprints.
+
 # ProtoFlux
 ProtoFlux is the coding language native to Resonite. It is a visual language in which you connect blocks by their input and output. The built in tool for this is the Proto flux tool. Which can be accessed from the Resonite essentials -> tools folder in the inventory. Or by pressing 3 on the keyboard. An exact guide on how to get started with ProtoFlux can be found on the [Resonite Wiki ProtoFlux page](https://wiki.resonite.com/ProtoFlux)
 
