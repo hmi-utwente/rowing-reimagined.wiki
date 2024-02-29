@@ -1,4 +1,4 @@
-This page describes the items in the inspector that is opened by the dev tool. Only the top level folders are described.
+This page describes the items in the inspector that is opened by the dev tool. Only the top level folders are described. Additionally it points out some items of note that are deeper in the inspector.
 
 # Resonite items
 This section gives a short description of each slot that has been added in by Resonite upon world creation
