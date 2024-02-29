@@ -66,6 +66,8 @@ This will stop the training. Instantly returning all boats to the starting posit
 
 
 ### Training menu
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/99ec44a3-5c3e-4ae8-92e5-78b64182ad27)
+
 The training menu can be used to set the settings that generalise over all boats.
 
 **Training type**
@@ -88,7 +90,17 @@ This settings starts the rowing animation automatically upon the start of the tr
 In this menu you can fill in either the distance of the training or the time that you will be rowing for.
 
 ### Velocity multiplier
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/a0a165bf-8ec4-4669-b523-6a7b1cb17bfa)
+
 Change the value in the velocity multiplier to change the calculated speed of the boat. A higher multiplier means a higher calculated speed.
 
 ### Template editor
-This checkbox allows you to activate and change the template from which all boats and rowers are generated.
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/585fd51f-0a0b-45dd-b093-cb6f7bfd8d56)
+
+This checkbox allows you to activate and change the template from which all boats and rowers are generated. You can change the templates the templates that appear in the world by navigating to them in the inspector. Or selecting them by pressing secondary on the Dev tool and then opening the inspector.
+
+Menu templates
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/8c034cf4-2e62-4ab6-83c4-c1d734efb41e)
+
+Boat template
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/a4fa2242-9d22-4032-8a92-fe78f2780a52)
