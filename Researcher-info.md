@@ -57,6 +57,7 @@ To delay the animation you can fill in a value in seconds in the delay field. Th
 
 ### Start and stop buttons
 <img width="563" alt="image" src="https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/39b2015b-fe0e-4973-835b-8a811da0c27c">
+
 **Start training**
 Start training will send the command to all boats to go and start rowing after the delay set in the training menu.
 
