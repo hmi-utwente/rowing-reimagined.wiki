@@ -15,8 +15,10 @@ Use the [Setup rower](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setu
 
 # Development guide
 ## Resonite basics
+The [Resonite basics](https://github.com/hmi-utwente/rowing-reimagined/wiki/Resonite-basics) page gives info on how to get multiple users in one world and the basic controls and terminology of Resonite.
 
-## Working with ProtoFlux Redprints 
+## Working with ProtoFlux & Redprints 
+The [Working with ProtoFlux & Redprints](https://github.com/hmi-utwente/rowing-reimagined/wiki/Working-with-Proto-Flux-&-Redprints) page gives info on how to get started with the coding infrastructure of the platform.
 
 ## Navigating the inspector
 [Navigating the inspector](https://github.com/hmi-utwente/rowing-reimagined/wiki/Navigating-the-inspector) explains where important aspects of the platform can be found within the Resonite platform.
