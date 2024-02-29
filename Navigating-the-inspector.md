@@ -1,3 +1,5 @@
+This page describes the items in the inspector that is opened by the dev tool. Only the top level folders are described.
+
 # Resonite items
 This section gives a short description of each slot that has been added in by Resonite upon world creation
 
@@ -84,3 +86,26 @@ Dynamic variable spaces are components within the inspector that make it so that
     * Websocket
     * WebLogger
 * RP3 Machine
+
+## Templates
+Four items have templates that any duplicates are generated from. You can make these templates appear by using the [template editor](https://github.com/hmi-utwente/rowing-reimagined/wiki/Researcher-info#template-editor) checkbox. These items are the boat and rower menu as well as the boat and rower. You need to change the template and generate new boats to do an update for all menus and boats.
+
+These templates are found in the following locations:
+1. Boat and rower menu
+- Rowing
+  - Devroom
+    - DevGroup
+      - BoatsOverview
+        - Template
+
+2. Boat
+- Rowing
+  - Boats
+    - Template
+
+3. Rower
+- Rowing
+  - Boats
+    - Template
+      - (SFRT1)Scull_Final_RealSize_TEST1
+        - Templates
