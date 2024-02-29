@@ -7,13 +7,17 @@ The developer room is located next to the main dock. In the image you can see a 
 
 ## Camera feed
 There is a screen in the developer room that shows a camera feed of the boats. This screen can be used to see any changes in the boats.
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/d3a21a92-8b58-4860-a555-6e4e10508c6a)
 
 ## Menus
 
 ### Boat generation menu
-In this menu fill in the amount of boats that are necessary and then click generate. The small river will automatically generate 2, the large river will automatically generate 6. Each boat contains 2 seats.
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/2a32ec94-6657-4b41-a9d5-8279de9ea1b0)
+
+In this menu fill in the amount of boats that are necessary and then click generate. Each boat contains 1 seats. The river size will automatically change based on the amount of boats. You might need to navigate back to the developer room after the world has changed size.
 
 ### Boat menu
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/5d21fef1-b672-4108-a96a-8470f4444862)
 The Boat menu allows you to put in settings for the whole boat and change some settings for all avatars.
 
 **Participant/non-AI boat (Boat 1)**
@@ -28,21 +32,22 @@ _Difference_
 When choosing difference you can fill in which boat ID to match. The boat ID can be found in the tot left of the menu. You can also fill in the difference as a percentage. If you were to fill in 1% difference to a boat going 10km/h, the boat will travel at 10.1km/h.
 
 _Speed_
-In this menu you can directly fill in a speed for the boat to travel at. This speed is in metres per second (m/s).
+In this menu you can directly fill in a speed for the boat to travel at. This speed is in metres per second (m/s). You can also add a max speed delay which is the time the boat takes to get up to maximum speed.
 
 _Time/Distance_
 This menu changes based on the training type, refer to the training menu. You can fill in the distance in metres or the finish time in seconds. The boat will then automatically calculate its speed based on the training length.
 
 
 ### Rower menu
+![image](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/b8416252-9513-40cf-94b8-93254cf62376)
 The rower menu allows you to see information on seats claimed by participants, as well as change the settings for the avatar rower. Rower 1 is the stroke rower.
-
-**Basic rower (Boat 1 Rower 2)**
-When the seat the menu is connected to nor has a participant claimed the seat the menu will appear like this. The only thing displayed will be "Info will appear here"
 
 **Participant rower (Boat 1 Rower 1)**
 Once a participant (or researcher for participant) has claimed a seat (refer to the rower setup)
 , the menu will display some values related to the rower on the left. On the right the activity status of the RP3 interface and data WebSocket is displayed. These should both be green when the training is started.
+
+**Basic rower (Boat 1 Rower 2)**
+When the seat the menu is connected to nor has a participant claimed the seat the menu will appear like this. The only thing displayed will be "Info will appear here"
 
 **Avatar rower (Boat 2 Rower 1 & 2)**
 When the checkbox is marked on the avatar rower, an avatar will appear in the seat. This avatar can be animated to row at a certain pace. To animate it at a certain pace use the right side of the menu to set a strokerate and to activate the animation.
@@ -50,10 +55,8 @@ To animate it based on another rower use the match function. At match boat fill 
 To delay the animation you can fill in a value in seconds in the delay field. This means the avatar will delay the movement for that long.
 
 
-### Change world size
-The leftmost button under the camera feed in the developer room allows you to change the world size. The small world has space for 2 boats, the large world has space for 6 boats. The button can be used to toggle between world sizes.
-
 ### Start and stop buttons
+<img width="563" alt="image" src="https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/39b2015b-fe0e-4973-835b-8a811da0c27c">
 **Start training**
 Start training will send the command to all boats to go and start rowing after the delay set in the training menu.
 
@@ -85,3 +88,6 @@ In this menu you can fill in either the distance of the training or the time tha
 
 ### Velocity multiplier
 Change the value in the velocity multiplier to change the calculated speed of the boat. A higher multiplier means a higher calculated speed.
+
+### Template editor
+This checkbox allows you to activate and change the template from which all boats and rowers are generated.
