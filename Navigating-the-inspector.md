@@ -1,6 +1,6 @@
-This page describes the items in the inspector that is opened by the dev tool. Only the top level folders are described. Additionally it points out some items of note that are deeper in the inspector.
+This page describes the slots in the inspector that is opened by the dev tool. Only the top level slots are described. Additionally it points out some slots of note that are deeper in the inspector.
 
-# Resonite items
+# Resonite slots
 This section gives a short description of each slot that has been added in by Resonite upon world creation
 
 ## Essentials
@@ -29,7 +29,7 @@ Assets contains all textures and materials for objects.
 **Player** \
 This contains all items that have been spawned in by players for use by players. As well as the players themselves. Items and tools left in the world spawned by the player will remain in this section after saving the world. Remove them if they are no longer used.
 
-## World visualisation
+## World visualisation slots
 
 **Ground** \
 This is the horizontal plane below the terrain. It will catch anyone that falls trough the terrain without collision. It can be removed if it is desired that someone falls until they respawn.
@@ -41,7 +41,7 @@ Controls the ambient light colour in the world. For the sun and sky go to Skybox
 This contains the sky and the sun. For the ambient lighting go to Light.
 
 
-# Rowing reimagined items
+# Rowing reimagined slots
 
 ## Useful objects
 
@@ -51,7 +51,7 @@ This is an avatar hidden below the environment that can be used by the researche
 **Redprint manager** \
 This floating red tesseract allows a developer to equip the redprint tool. It is also used as a centralised hub to implement the redprint functionality.
 
-## Important slots
+## Main slots
 
 ### Environment
 The environment slot is the parent off all the static visuals that are not part of any rowing system. These are:
