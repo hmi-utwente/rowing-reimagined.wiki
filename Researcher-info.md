@@ -1,3 +1,9 @@
+This page has a video of an example setup, as well as details on what every menu in the developer room does.
+
+# Developer room research setup video
+
+
+
 # The developer room
 The developer room is the location in which menus that change things about the rowing system are located. This section discusses all the menus in details
 
