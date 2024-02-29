@@ -3,6 +3,8 @@ When booting up Resonite, a menu will automatically open on startup each time af
 
 To enter the world, click on the inventory item and then on open world in the changed top bar.
 
+For more info on all the buttons, head to the [Resonite Wiki inventory page](https://wiki.resonite.com/Inventory)
+
 ## Inviting other accounts
 When in the world, you can invite other users such as the rower users by inviting them in the contacts tab. To invite a user, make sure you've sent them a contact request and accepted it. (You need to accept it on the other account yourself if you host both) 
 
@@ -36,7 +38,7 @@ The forward, backward, left and right movement is relative to the direction the 
 * Grabbing is usually done by closing your hand around the controller. There is either a button or a capacitive sensor under your fingers.
 * the context menu is opened by a numbered or lettered button that is pressed by the thumb.
 
-For exact info on your controller head to the [Resonite wiki](https://wiki.resonite.com/Basic_Controls).
+For exact info on your controller head to the [Resonite wiki basic controls page](https://wiki.resonite.com/Basic_Controls).
 
 ## Desktop controls
 
