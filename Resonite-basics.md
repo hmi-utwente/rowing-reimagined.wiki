@@ -1,3 +1,5 @@
+This page explains some basics of using Resonite. It explains how to enter the world and some of the commonly buttons and their names. Doing the Resonite tutorial will also already help you on your way. The Resonite tutorial starts up automatically on Resonite if there is no account logged in on start up.
+
 # Entering the world
 When booting up Resonite, a menu will automatically open on startup each time after having logged in. This menu starts on the home tab. If you want to start a world, navigate to the inventory tab. In the inventory tab any worlds you've saved are stored. The rowing world will also be stored there after having followed the [first time VR setup](https://github.com/hmi-utwente/rowing-reimagined/wiki/First-time-setup#setting-up-in-vr).
 
