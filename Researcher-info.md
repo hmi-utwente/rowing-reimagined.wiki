@@ -1,6 +1,3 @@
-# Opening and storing the world
-TODO, how to gain access to the world
-
 # The developer room
 The developer room is the location in which menus that change things about the rowing system are located. This section discusses all the menus in details
 
