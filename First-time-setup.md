@@ -1,7 +1,7 @@
 # The finished setup
 ![ConnectedRP3](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/6260fadb-1690-4b36-83ce-c6dd838fa5f1)
 
-# Setting up VR
+# Setting up the physical world
 
 ## Items needed
 The following items are needed for a full VR setup:
@@ -45,9 +45,10 @@ For the handle use the strap to wrap it around the centre of the handle.
 For the flywheel tracker put it on the front of the machine with electrical tape.
 ![20240206_153441](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/07535f1d-cc53-458f-bbae-fc7996fd0f73)
 
-## Setting up the computers
+# Setting up the computers
 There are two computers to set up, the one for the researcher and the one that for the participant. The researcher one needs to download SteamVR & Resonite. the participant's computer also needs to have the Valve index, the tundra tracker dongle and the RP3 data cable attached to it. As well as download the RP3 Interface and the data WebSocket.
 
 On the computer download SteamVR from [Steam](https://store.steampowered.com) to use the Valve index. Steam is an online store that can be used to install gaming software. Boot up SteamVR and follow the room-scale setup. Also on Steam, download [Resonite](https://store.steampowered.com/app/2519830/Resonite/) from the store. When booting up Resonite for the first time, create an account or log in to an existing one and follow the Tutorial.
 
-
+# Setting up in VR
+Downloading and storing the world
