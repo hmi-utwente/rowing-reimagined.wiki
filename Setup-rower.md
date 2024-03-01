@@ -7,11 +7,13 @@ On the participant's computer, three programs need to be started. The RP3 Interf
 
 ## 1. RP3 interface
 ![RP3 Interface](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/365439ee-d09e-446d-aa99-68baedd96f78)
+
 Boot up the RP3 interface using the .exe application. Click the find machine button. A list of COM names should appear in the menu on the left hand side. These are all the detected USB devices. Select the one the RP3 machine's usb is connected to. Usually this is the one with the highest number. If you've selected the right port, the graph will spike up. If you've not selected the right port, close the program and start it up again. Then choose a different port.
 Once you have the right port you can leave this program running in the background.
 
 ## 2. Data WebSocket
 ![Pasted image 20231031134118](https://github.com/hmi-utwente/rowing-reimagined/assets/33281082/344655a0-c8b9-4f3c-bf4f-a00916d74bfd)
+
 Boot up the data WebSocket using the .exe application. In this program first click open file to navigate to the location where you want to save your file and give it a name. Afterwards press the start button at the bottom of the application to start collecting data. Preferably do this just before a training/race is started. Once you have collected the data press stop to stop collecting data. 
 To collect new data, select a new file. Then press start again.
 
