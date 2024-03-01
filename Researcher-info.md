@@ -70,7 +70,7 @@ Once a participant (or researcher for participant) has claimed a seat (refer to 
 When the seat the menu is connected to nor has a participant claimed the seat the menu will appear like this. The only thing displayed will be "Info will appear here"
 
 **Avatar rower (Boat 2 Rower 1 & 2)**
-When the checkbox is marked on the avatar rower, an avatar will appear in the seat. This avatar can be animated to row at a certain pace. To animate it at a certain pace use the right side of the menu to set a strokerate and to activate the animation.
+When the checkbox on the top right of the menu is marked, an avatar will appear in the seat. This avatar can be animated to row at a certain pace. To animate it at a certain pace use the right side of the menu to set a stroke rate and to activate the animation.
 To animate it based on another rower use the match function. At match boat fill in the boat ID of the rower you want to match. At match rower fill in the Rower ID that you want to match. For example match boat 1, match rower 1 will have the avatar row in the same tempo as the first (stroke) rower of boat 1. 
 To delay the animation you can fill in a value in seconds in the delay field. This means the avatar will delay the movement for that long.
 
