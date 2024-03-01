@@ -27,9 +27,9 @@ Equip the avatar at the pedestals using the equip avatar button. Don't equip the
 ## 2. Calibrating trackers
 To calibrate the trackers from the real world to the virtual world sit physically on the RP3 machine. Then in the virtual world, enter the seat on the virtual RP3 machine. You can do so by clicking on any of the translucent parts and clicking enter seat on the pop up. You can jump using the controller at any point to get off.
 
-When on the RP3 machine select all the trackers by clicking the select tracker button for each tracker. Then pointing and clicking on the appropriate tracker that you see floating around in the virtual world.
+When on the RP3 machine select all the trackers by clicking the select tracker button for each tracker. Then pointing and clicking on the appropriate tracker that you see floating around in the virtual world. This [video](https://youtu.be/I-3PoaTXmtY) shows an example of the selection in VR.
 
-After having selected all trackers, click align and save. Then go to the Adjust alignment tab. Here make any changes to rotation or position of individual objects. You can do this until you feel that the physical and virtual RP3 machine line up. Then, jump using the controller to get out of the seat.
+After having selected all trackers, click align and save. Then go to the Adjust alignment tab. Here make any changes to rotation or position of individual objects. You can do this until you feel that the physical and virtual RP3 machine line up. Then, jump using the controller to get out of the seat. This [video](https://youtu.be/kD5ErgqI3l8) shows an example of adjusting the alignment
 
 ## 3. Entering the boat
 To enter the boat at the dock, there is a simple menu for each seat that isn't occupied by an avatar. Click all buttons from top to bottom to enter the seat. If you do not yet want to enter the seat, but just want to load the configuration, you can forego clicking the 4th button for now.
