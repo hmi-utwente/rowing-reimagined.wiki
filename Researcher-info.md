@@ -1,7 +1,21 @@
 This page has a video of an example setup, as well as details on what every menu in the developer room does.
 
-# Developer room research setup video
+# Developer room research setup step-by-step
 
+1. Choose an amount of boats in the boat generation menu and press generate
+2. For each boat set the amount of rowers and press regenerate boat in the boat menu
+3. Choose whether to put the race on distance or time in the training menu
+4. Indicate which boats are AI boats in the boat menu
+5. Set up the AI boat's speed and the base animation of the avatars in the boat menu
+6. Indicate which rowers are avatars in the non-AI boats
+7. Set up the rowers in all boats, indicating whether they need to copy an animation by filling in the matching settings
+8. Set up the rowers with the [Setup rower](https://github.com/hmi-utwente/rowing-reimagined/wiki/Setup-rower) guide up until entering the boat
+9. Check if all the websockets have been set up correctly in the rower menus of the participants
+10. Check the settings in the training menu for the starting and resetting requirements
+11. Have the rowers enter the seat
+12. Press start race
+13. When a training is completed, press stop race to reset
+14. Repeat step 11-13 for more trials with the same settings
 
 
 # The developer room
